@@ -1,0 +1,3 @@
+ hello everyone
+we are learned how to create new branch with auto switch 
+using git branch -b command
